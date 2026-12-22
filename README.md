@@ -7,13 +7,14 @@ Game Development student at **Pace University** in New York City 🗽. I build g
 ## Featured projects
 
 ### [Arena Netcode](https://github.com/Plpforlife2027/arena-netcode)
-An online multiplayer arena game in C# and Unity, built from the networking up.
+An online multiplayer arena game in C# and Unity, from the networking up to accounts, matchmaking and a stats site.
 
-- **Server in charge:** clients only send the keys they hold, so they can't cheat their position
-- **Custom UDP protocol:** hand-written binary messages, fuzz-tested against 50,000 random packets
-- **Smooth movement:** other players glide between server updates instead of jumping
-- **Tested on bad connections:** a lag simulator I wrote adds ping, jitter and packet loss; the game stays playable at 100 ms ping with 5% loss
-- **121 automated tests**, with measured results in the README
+- **Instant controls on a slow connection:** 6–43 ms from key press to screen instead of 245–279 ms, at 100 ms ping with 5% packet loss
+- **Fair shooting:** 96–100% of shots at a moving target hit with lag compensation, 4–9% without
+- **Server in charge:** clients only send the keys they hold, over a custom UDP protocol, so they can't cheat their position
+- **Full web side:** log-in, matchmaking and Elo ratings in .NET and PostgreSQL, with a React stats site
+- **Load-tested with bots:** 175 matches (700 players) at once on one logical processor
+- **377 automated C# tests**, run on GitHub at every push, along with the Docker containers
 
 ### [Chess Engine](https://github.com/Plpforlife2027/chess-engine)
 A chess AI written from scratch in C++20, with a 3D game in Unity to play against it.
@@ -26,16 +27,17 @@ A chess AI written from scratch in C++20, with a 3D game in Unity to play agains
 
 | Project | What it is | Built with |
 |---|---|---|
-| [VR Zombie Shooter](https://github.com/Plpforlife2027/CS357-Project2-VR-Zombie-Shooter) | VR shooter where you grab a rifle and fight zombies | Unity 6, XR Interaction Toolkit, C# |
+| [VR Zombie Shooter](https://github.com/Plpforlife2027/CS357-Project2-VR-Zombie-Shooter) | VR shooter where you grab a rifle and stop zombies that hunt you, animated in code | Unity 6, XR Interaction Toolkit, C# |
 | [AR Basketball](https://github.com/Plpforlife2027/Basketball-AR-GAME-) | Mobile AR game with a timing-based shot meter and real ballistic shot arcs | Unity, AR Foundation, C# |
 | [Portfolio site](https://plpforlife2027.github.io/project3-Plpforlife2027/) | My personal site with animated canvas scenes for each project | React, JavaScript |
 | [Games on itch.io](https://bennyliza20.itch.io/) | 2D Unity games you can play in the browser, including Sprout's Forest Escape (enemy AI, save system) and SkyHop Adventure | Unity, C# |
 
 ## Skills
 
-- **Languages:** C#, C++, Python, JavaScript, Java, HTML/CSS
+- **Languages:** C#, C++, Python, JavaScript, TypeScript, SQL, Java, HTML/CSS
 - **Game dev:** Unity (2D, VR, AR), game networking
-- **Tools:** Git, GitHub, React, .NET, xUnit
+- **Web and data:** .NET, React, PostgreSQL
+- **Tools:** Git, GitHub Actions, Docker, CMake, xUnit
 
 ## Find me
 
