@@ -1,11 +1,10 @@
 # Hi, I'm Benny Lizardo 👋
 
-Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work.
+Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work and on writing a chess AI in C++.
 
 - 🔭 **Looking for:** software engineering and game development internships
-- 🌱 **Working on now:** client-side prediction for my multiplayer game, so your own player responds instantly even on a laggy connection
 
-## Featured project
+## Featured projects
 
 ### [Arena Netcode](https://github.com/Plpforlife2027/arena-netcode)
 An online multiplayer arena game in C# and Unity, built from the networking up.
@@ -15,6 +14,13 @@ An online multiplayer arena game in C# and Unity, built from the networking up.
 - **Smooth movement:** other players glide between server updates instead of jumping
 - **Tested on bad connections:** a lag simulator I wrote adds ping, jitter and packet loss; the game stays playable at 100 ms ping with 5% loss
 - **121 automated tests**, with measured results in the README
+
+### [Chess Engine](https://github.com/Plpforlife2027/chess-engine)
+A chess AI written from scratch in C++20, with a 3D game in Unity to play against it.
+
+- **Rated about 2040** on the CCRL Blitz computer scale, measured over 300 games
+- **28 times faster** after optimizing, with the same best moves and scores
+- **Rules checked** against published counts, up to 1.49 billion moves
 
 ## Other projects
 
