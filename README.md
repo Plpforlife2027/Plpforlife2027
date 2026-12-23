@@ -1,6 +1,6 @@
 # Hi, I'm Benny Lizardo 👋
 
-Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work and on writing a chess AI in C++.
+Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work, writing a chess AI in C++, and predicting subway crowds with machine learning in Python.
 
 - 🔭 **Looking for:** software engineering and game development internships
 
@@ -23,6 +23,13 @@ A chess AI written from scratch in C++20, with a 3D game in Unity to play agains
 - **28 times faster** after optimizing, with the same best moves and scores
 - **Rules checked** against published counts, up to 1.49 billion moves
 
+### [Subway Predictor](https://github.com/Plpforlife2027/subway-predictor)
+Machine learning in Python that predicts how busy each of New York City's 424 subway stations will be, hour by hour, one week ahead.
+
+- **Real data:** 2.5 billion subway entries from the MTA, downloaded, checked and cleaned
+- **Half the error on holidays:** 23.3% instead of 45.8% for the best simple guess, on 101 days the model had never seen
+- **Honest results:** 11.7% off over all days against 12.5% for that guess, with the biggest misses explained
+
 ## Other projects
 
 | Project | What it is | Built with |
@@ -36,7 +43,7 @@ A chess AI written from scratch in C++20, with a 3D game in Unity to play agains
 
 - **Languages:** C#, C++, Python, JavaScript, TypeScript, SQL, Java, HTML/CSS
 - **Game dev:** Unity (2D, VR, AR), game networking
-- **Web and data:** .NET, React, PostgreSQL
+- **Web and data:** .NET, React, PostgreSQL, pandas, scikit-learn
 - **Tools:** Git, GitHub Actions, Docker, CMake, xUnit
 
 ## Find me
