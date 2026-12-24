@@ -1,6 +1,6 @@
 # Hi, I'm Benny Lizardo 👋
 
-Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work, writing a chess AI in C++, and predicting subway crowds with machine learning in Python.
+Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work, writing a chess AI in C++, predicting subway crowds with machine learning in Python, and teaching kids to code with a Minecraft mod in Java.
 
 - 🔭 **Looking for:** software engineering and game development internships
 
@@ -29,6 +29,14 @@ Machine learning in Python that predicts how busy each of New York City's 424 su
 - **Real data:** 2.5 billion subway entries from the MTA, downloaded, checked and cleaned
 - **Half the error on holidays:** 23.3% instead of 45.8% for the best simple guess, on 101 days the model had never seen
 - **Honest results:** 11.7% off over all days against 12.5% for that guess, with the biggest misses explained
+
+### [Robot Coder](https://github.com/Plpforlife2027/robot-coder)
+A Minecraft mod in Java for kids who have never coded. They write a short program, and a robot carries it out in the game.
+
+- **Its own small language:** loops, questions and your own commands, read by a parser written from scratch
+- **Mistakes are explained:** "I don't know 'trun left'. Did you mean 'turn'?"
+- **Three lessons** that check what the robot did, so there are many right answers
+- **Tested in the real game:** five tests play Minecraft by themselves, along with 90 quick checks at every push
 
 ## Other projects
 
