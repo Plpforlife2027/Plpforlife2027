@@ -1,6 +1,6 @@
 # Hi, I'm Benny Lizardo 👋
 
-Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work, writing a chess AI in C++, predicting subway crowds with machine learning in Python, and teaching kids to code with a Minecraft mod in Java.
+Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work, writing a chess AI in C++, predicting subway crowds with machine learning in Python, teaching kids to code with a Minecraft mod in Java, and making everyday routines easier with a web app in TypeScript.
 
 - 🔭 **Looking for:** software engineering and game development internships
 
@@ -15,6 +15,14 @@ An online multiplayer arena game in C# and Unity, from the networking up to acco
 - **Full web side:** log-in, matchmaking and Elo ratings in .NET and PostgreSQL, with a React stats site
 - **Load-tested with bots:** 175 matches (700 players) at once on one logical processor
 - **377 automated C# tests**, run on GitHub at every push, along with the Docker containers
+
+### [Daily Steps](https://github.com/Plpforlife2027/daily-steps)
+A web app in React and TypeScript that shows everyday routines one step at a time. **[Try it in your browser](https://plpforlife2027.github.io/daily-steps/)**
+
+- **Made to be easy to use:** big buttons, help on every step and a voice that reads aloud, following W3C's guide for people with cognitive and learning disabilities
+- **Private:** no account, and the routines you make or share never go to a server
+- **Works without internet**, with a service worker written by hand
+- **Tested in a real browser:** 12 tests that use the keyboard, turn the website off and publish a new version, along with 36 quick tests at every push
 
 ### [Chess Engine](https://github.com/Plpforlife2027/chess-engine)
 A chess AI written from scratch in C++20, with a 3D game in Unity to play against it.
@@ -53,7 +61,7 @@ A Minecraft mod in Java for kids who have never coded. They write a short progra
 - **Languages:** C#, C++, Python, JavaScript, TypeScript, SQL, Java, HTML/CSS
 - **Game dev:** Unity (2D, VR, AR), game networking
 - **Web and data:** .NET, React, PostgreSQL, pandas, scikit-learn
-- **Tools:** Git, GitHub Actions, Docker, CMake, xUnit
+- **Tools:** Git, GitHub Actions, Docker, CMake, xUnit, Playwright
 
 ## Find me
 
