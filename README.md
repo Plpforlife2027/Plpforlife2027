@@ -51,7 +51,7 @@ A Minecraft mod in Java for kids who have never coded. They write a short progra
 
 | Project | What it is | Built with |
 |---|---|---|
-| [VR Zombie Shooter](https://github.com/Plpforlife2027/CS357-Project2-VR-Zombie-Shooter) | VR shooter where you grab a rifle and stop zombies that hunt you, animated in code | Unity 6, XR Interaction Toolkit, C# |
+| [VR Zombie Shooter](https://github.com/Plpforlife2027/CS357-Project2-VR-Zombie-Shooter) | VR shooter where you grab a rifle and stop zombies that hunt you, animated in code. **[Download it for Windows](https://github.com/Plpforlife2027/CS357-Project2-VR-Zombie-Shooter/releases/latest)** | Unity 6, XR Interaction Toolkit, C# |
 | [Full Court Countdown](https://github.com/Plpforlife2027/full-court-countdown) | VR basketball with a skeleton defender that jumps at your shots and falls for pump fakes. **[Download it for Windows](https://github.com/Plpforlife2027/full-court-countdown/releases/latest)** | Unity 6, XR Interaction Toolkit, C# |
 | [AR Basketball](https://github.com/Plpforlife2027/Basketball-AR-GAME-) | Mobile AR game with a timing-based shot meter and real ballistic shot arcs | Unity, AR Foundation, C# |
 | [Portfolio site](https://plpforlife2027.github.io/project3-Plpforlife2027/) | My personal site with animated canvas scenes for each project | React, JavaScript |
