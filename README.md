@@ -2,7 +2,8 @@
 
 Game Development student at **Pace University** in New York City 🗽. I build games in Unity and C#, and lately I've been going deep on how online multiplayer games actually work, writing a chess AI in C++, predicting subway crowds with machine learning in Python, teaching kids to code with a Minecraft mod in Java, and making everyday routines easier with a web app in TypeScript.
 
-- 🔭 **Looking for:** software engineering and game development internships
+- 🔭 **Looking for:** software engineering and game development internships in New York or remote
+- 🎓 **Graduating:** December 2027
 
 ## Featured projects
 
@@ -32,7 +33,7 @@ A chess AI written from scratch in C++20, with a 3D game in Unity to play agains
 - **Rules checked** against published counts, up to 1.49 billion moves
 
 ### [Subway Predictor](https://github.com/Plpforlife2027/subway-predictor)
-Machine learning in Python that predicts how busy each of New York City's 424 subway stations will be, hour by hour, one week ahead.
+Machine learning in Python that predicts how busy each of New York City's 424 subway stations will be, hour by hour, one week ahead. **[Try it in your browser](https://plpforlife2027.github.io/subway-predictor/)**
 
 - **Real data:** 2.5 billion subway entries from the MTA, downloaded, checked and cleaned
 - **Half the error on holidays:** 23.3% instead of 45.8% for the best simple guess, on 101 days the model had never seen
