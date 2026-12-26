@@ -25,7 +25,7 @@ A web app in React and TypeScript that shows everyday routines one step at a tim
 - **Tested in a real browser:** 12 tests that use the keyboard, turn the website off and publish a new version, along with 36 quick tests at every push
 
 ### [Chess Engine](https://github.com/Plpforlife2027/chess-engine)
-A chess AI written from scratch in C++20, with a 3D game in Unity to play against it.
+A chess AI written from scratch in C++20, with a 3D game in Unity to play against it. **[Download it for Windows](https://github.com/Plpforlife2027/chess-engine/releases/latest)**
 
 - **Rated about 2040** on the CCRL Blitz computer scale, measured over 300 games
 - **28 times faster** after optimizing, with the same best moves and scores
@@ -39,7 +39,7 @@ Machine learning in Python that predicts how busy each of New York City's 424 su
 - **Honest results:** 11.7% off over all days against 12.5% for that guess, with the biggest misses explained
 
 ### [Robot Coder](https://github.com/Plpforlife2027/robot-coder)
-A Minecraft mod in Java for kids who have never coded. They write a short program, and a robot carries it out in the game.
+A Minecraft mod in Java for kids who have never coded. They write a short program, and a robot carries it out in the game. **[Download the mod](https://github.com/Plpforlife2027/robot-coder/releases/latest)**
 
 - **Its own small language:** loops, questions and your own commands, read by a parser written from scratch
 - **Mistakes are explained:** "I don't know 'trun left'. Did you mean 'turn'?"
